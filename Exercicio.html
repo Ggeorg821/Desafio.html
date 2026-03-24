@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sistema de Cadastro de Alunos</title>
+  </head>
+
+  <body>
+    <!-- Identificação do sistema -->
+    <header>
+      <h1>Sistema de Cadastro de Alunos</h1>
+      <p>Escola Técnica Laion</p>
+    </header>
+
+    <main>
+      <!-- Formulário de cadastro -->
+      <section>
+        <h2>Cadastrar Novo Aluno</h2>
+
+        <form>
+          <!-- Dados pessoais -->
+          <fieldset>
+            <legend>Dados do Aluno</legend>
+
+            <label>Nome:</label><br />
+            <input type="text" name="nome" /><br /><br />
+
+            <label>Email:</label><br />
+            <input type="email" name="email" /><br /><br />
+
+            <label>Data de Nascimento:</label><br />
+            <input type="date" name="nascimento" /><br /><br />
+          </fieldset>
+
+          <!-- Informações acadêmicas -->
+          <fieldset>
+            <legend>Informações Acadêmicas</legend>
+
+            <label>Curso:</label><br />
+            <select name="curso">
+              <option>ADS</option>
+              <option>Informática</option>
+              <option>Redes</option></select
+            ><br /><br />
+
+            <label>Período:</label><br />
+            <input type="number" name="periodo" /><br /><br />
+
+            <label>Turno:</label><br />
+            <input type="radio" name="turno" /> Manhã
+            <input type="radio" name="turno" /> Tarde
+            <input type="radio" name="turno" /> Noite
+          </fieldset>
+
+          <br />
+          <button type="submit">Cadastrar</button>
+        </form>
+      </section>
+
+      <!-- Lista de alunos -->
+      <section>
+        <h2>Alunos Cadastrados</h2>
+
+        <table border="1">
+          <tr>
+            <th>Nome</th>
+            <th>Email</th>
+            <th>Curso</th>
+            <th>Período</th>
+          </tr>
+
+          <tr>
+            <td>João Silva</td>
+            <td>joao@email.com</td>
+            <td>ADS</td>
+            <td>2</td>
+          </tr>
+
+          <tr>
+            <td>Maria Souza</td>
+            <td>maria@email.com</td>
+            <td>Redes</td>
+            <td>1</td>
+          </tr>
+        </table>
+      </section>
+    </main>
+
+    <footer>
+      <p>Contato: escola@email.com</p>
+    </footer>
+  </body>
+</html>
